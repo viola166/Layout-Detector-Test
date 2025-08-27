@@ -1,0 +1,223 @@
+[
+    {
+        "lecture": "TEST Introduction to Artificial Intelligence 2021",
+        "videos": [
+            {
+                "id": 0,
+                "video_name": "1.1.1. AI Definitions - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/5e66dab8-029c-4f61-b575-8da407a86d5c/b3a233ab-0cde-41c3-960e-685d1554e5d0/112_ai_definitions.mp4"
+            },
+            {
+                "id": 1,
+                "video_name": "1.2.1. Alan Turing - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/e0fb9cab-e5bc-441d-86e8-7fceb38d8d7e/2dab96a8-a409-4af1-9d48-ae3249ef5c63/113_alan_turing.mp4"
+            },
+            {
+                "id": 2,
+                "video_name": "1.2.2. Newell and Simon: The Logic Theorist - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/744502aa-fd4d-4650-a2fb-a697ac61846c/b9fa6434-b5e8-4738-a196-a41a43744e4e/122_newell_simon.mp4"
+            },
+            {
+                "id": 3,
+                "video_name": "1.2.3. Early AI Landmarks - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/155e284d-61b1-43e7-bbf2-e0b948a45311/01a578cd-7fbb-4b0f-b63b-211c5a59a028/123_early_ai_landmarks.mp4"
+            },
+            {
+                "id": 4,
+                "video_name": "1.2.4. AI today - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/3e81927c-808b-4848-9f93-790145cd5548/f11c47a4-64af-4836-8495-346cdf0974b5/124_ai_today.mp4"
+            },
+            {
+                "id": 5,
+                "video_name": "1.2.5. Recent Achievements in AI - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/a06bcff3-9d34-46aa-8423-7e04cd601d3d/0c1a5834-7c45-4161-8aa6-3294807ea4d3/125_recent_achievements.mp4"
+            },
+            {
+                "id": 6,
+                "video_name": "1.3.2. The Termites Example - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/7b4a8c5a-b427-4a5d-a12a-97da3b964925/7f4134b2-b0c7-4f80-b0f7-5b976c084ebe/132_termites.mp4"
+            },
+            {
+                "id": 7,
+                "video_name": "1.3.3. Emergence - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/1e8e4eeb-8506-4324-a9da-b24613b38bdb/29132fcd-2317-4b45-945f-641d3fd5f590/133_emergence.mp4"
+            },
+            {
+                "id": 8,
+                "video_name": "1.3.5. Eliza - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/caba00af-7cde-4926-8edb-428afb8c0177/17a99bfe-3fec-4f93-b80e-9f5372d08273/135_eliza.mp4"
+            },
+            {
+                "id": 9,
+                "video_name": "210 What is Logic Programming - Introduction? - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/b84a4d1b-47da-4253-8fe0-9ea0bb76ac19/ff3e964a-9ccf-4732-b650-88b733b4e217/210_introduction.mp4"
+            },
+            {
+                "id": 10,
+                "video_name": "2.3.1. Prolog Syntax - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/77d8a3b0-4bdf-422c-933f-a3ec20d20064/9a27ec95-0330-4719-9c53-3ec277efdc8a/231_prolog_syntax.mp4"
+            },
+            {
+                "id": 11,
+                "video_name": "2.5.1. Basic concepts: Variables and Backtracking - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/9346ea79-7a5c-4865-a870-527cd9badbd2/7e4bb363-0ef1-4f64-9b72-4c44116044dd/251_basic_concepts_variables.mp4"
+            },
+            {
+                "id": 12,
+                "video_name": "2.5.2. Basic concepts: Unification - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/9c9abb4b-0553-42d5-86bf-0c9540f254b8/8c4b8a03-ee8b-4635-990e-5196fdf69054/252_basic_concepts_unification.mp4"
+            },
+            {
+                "id": 13,
+                "video_name": "2.5.2. Basic concepts: Prolog Proof Procedure - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/df18a329-8827-47d9-a2f0-514db18fb3a9/ee0afc69-8ad6-427e-9c7a-26a6eaf04cfc/253_basic_concepts_proof_procedure.mp4"
+            },
+            {
+                "id": 14,
+                "video_name": "3.3.1. Knowledge Representation - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/297fba5f-9699-417f-b449-2ffe16574b0f/b4093717-f59e-4928-97e7-111bbb06d9a0/331_knowledge_representation.mp4"
+            }
+        ]
+    },
+    {
+        "lecture": "TEST Methods of Artificial Intelligence 2021_2022",
+        "videos": [
+            {
+                "id": 0,
+                "video_name": "01-01 Local Search - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/09e81518-07ff-4bd7-b2ed-fe5116b32356/d6cdd916-6c00-42e6-9957-4f3d376555ac/01_01_local_search.mp4"
+            },
+            {
+                "id": 1,
+                "video_name": "01-02 Hill Climbing - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/4ce24ab3-d32f-4296-8c9c-a1d0ddc43a0f/d2fbc9cb-10e9-4ce6-a5c0-6f43f61fef80/01_02_hill_climbing.mp4"
+            },
+            {
+                "id": 2,
+                "video_name": "01-03 N-Queens Example - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/a54e99f8-06e8-427a-bd8b-b99f7d16bba6/888b536b-949d-4db7-873d-aeda6c7fadf7/01_03_nquees_example.mp4"
+            },
+            {
+                "id": 3,
+                "video_name": "01-10 Variants of Hill Climbing - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/f6acf8a6-1579-4e80-a66e-a507fab7622c/343fcfdc-d305-4de5-be2d-0b0b6cb89136/01_10_variants_of_hill_climbing.mp4"
+            },
+            {
+                "id": 4,
+                "video_name": "01-11 Simulated Annealing - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/280f17bb-baa4-43e6-8525-881045558f09/81cf2ba3-680a-4ca2-a802-120aa683ab9d/01_11_simulated_annealing.mp4"
+            },
+            {
+                "id": 5,
+                "video_name": "01-13 Local Beam Search - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/d484f7a6-9121-4a75-9cb1-6508efc7f2ab/29be212a-31f5-46d6-bcb1-29fca2a7bdd3/01_13_local_beam_search.mp4"
+            },
+            {
+                "id": 6,
+                "video_name": "03-01 Constraint Satisfaction Problems: Examples and Definitions - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/cf12ff8d-d520-4804-9247-11b04131fd84/970706c4-3d14-4766-9f43-0d97a5923ae3/03_01_csp_examples_definitions.mp4"
+            },
+            {
+                "id": 7,
+                "video_name": "03-02 Constraint Satifaction Problems: Consistency Concepts - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/c8e9146b-e433-4c9a-9d25-7a903f8340e6/d5db3e0b-3c8d-45d2-9329-c8bf35131b31/03_02_csp_consistency_concepts.mp4"
+            },
+            {
+                "id": 8,
+                "video_name": "03-03 Constraint Satisfaction Problems: Arc Consistency - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/608ff332-ed59-42e4-95fb-bf41c973dfab/94680528-5307-4447-80d5-c560c281179e/03_03_csp_arc_consistency.mp4"
+            },
+            {
+                "id": 9,
+                "video_name": "03-04 Constraint Satisfaction Problems: Path and k-consistency - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/d1d2a980-2873-4325-bf1c-9431a9ed4fd2/d1242a0f-6342-47f0-a388-5e415aa1d07b/03_04_csp_path_k_consistency.mp4"
+            },
+            {
+                "id": 10,
+                "video_name": "03-05 Constraint Satisfaction Problems: Local Search - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/772dd003-55dd-4ae9-ae28-7c4ec4be083c/a2d1a624-2647-4973-8169-1e457e367c3e/03_05_csp_local_search.mp4"
+            },
+            {
+                "id": 11,
+                "video_name": "06-01 Introduction - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/ff80cc47-d4d5-434f-8cdc-83c83962ef88/51032c00-fabd-4638-bd41-d5bedf5ca7e5/2021_11_22_22_19___06_01_Introduction___Marco_Volpe__presentation__OC_.mp4"
+            },
+            {
+                "id": 12,
+                "video_name": "06-02 Ontological Engineering - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/cec9e0cf-a695-4068-a099-07a9af0c2475/b48f30be-0836-4185-9d8e-0de9fb9bcac8/2021_11_22_23_34___06_02_Ontological_Engineering___Marco_Volpe__presen.mp4"
+            },
+            {
+                "id": 13,
+                "video_name": "06-03 Categories and Objects - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/2bd29164-0023-4e2a-a9c9-bf3f23778135/128bebef-c6cb-482c-a947-30501aec2082/2021_11_23_13_56___06_03_Categories_and_Objects___Marco_Volpe__present.mp4"
+            },
+            {
+                "id": 14,
+                "video_name": "06-04 Event Calculus - Mock course MoAI - SoSe 2021 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/948b1197-5970-480e-a40d-6307b8d7a705/a5d3264f-812b-48b9-8824-599fafb8a07a/2021_11_23_14_50___06_04_Event_Calculus___Marco_Volpe__presentation__O.mp4"
+            }
+        ]
+    },
+    {
+        "lecture": "TEST ML for Cognitive Computational Neuroscience 2021_2022",
+        "videos": [
+            {
+                "id": 0,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 07.11.2022 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/8e80557d-a298-45c7-9692-2c0f8dd40b9e/881a5067-1503-4ae1-b590-138bf15e3678/presentation_c4631520_dc66_4a6e_822c_5d278950ead2.mp4"
+            },
+            {
+                "id": 1,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 14.11.2022 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/20dc4c1d-1155-4e70-a518-ae2803fa734c/de567570-96e3-4974-a9df-4995d4cd8b44/presentation_ea06cde6_a4e9_4893_b79d_e16048087c1f.mp4"
+            },
+            {
+                "id": 2,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 21.11.2022 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/7a299c6b-8b93-45b9-8f5c-c433c8e16d49/97b45fcf-ebe5-4f40-a4b2-7f613fcf5473/presentation_84c1fe24_290f_46ec_875e_1a38f7d19f35.mp4"
+            },
+            {
+                "id": 3,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 28.11.2022 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/ef1c3269-fc6c-4953-bf88-179602933b8b/8e979163-8ae0-45a3-a112-7b9ea3b50475/presentation_63afbe6f_9ca8_4a62_ac24_25ec6e52eac1.mp4"
+            },
+            {
+                "id": 4,
+                "video_name": "Machine learning in cognitive computational neuroscience - Lecture 6 - 12.12.2022 (2022-12-12 11:51:30) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/ff955e8b-983a-44a4-8beb-09705c297310/af943882-4d77-4c8c-bb27-6f89215128aa/presentation_25cc77ad_9955_4e7c_8341_33522b25ee5f.mp4"
+            },
+            {
+                "id": 5,
+                "video_name": "Machine learning in cognitive computational neuroscience - Lecture 7 - 19.12.2022 (2022-12-19 12:10:00) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/1dcb1df4-8597-4cc5-925a-63678c7526b8/b4d7e913-578f-452c-b5a3-e19e023de5dd/presentation_965d68d7_a2fa_4b67_a3a1_10c17e02726d.mp4"
+            },
+            {
+                "id": 6,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 09.01.2023 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/60360176-7e90-48c3-928f-07bdbe3aefd0/f7470770-2fe7-4caf-9b50-121861499c9a/presentation_99aed041_dfa6_445c_b37a_959de1747848.mp4"
+            },
+            {
+                "id": 7,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 16.01.2023 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/ee754173-d0b5-42f6-bf90-669dcebae84b/36868cf7-3f18-4986-a0df-609add52e7d5/presentation_4acc2f45_b4c4_440c_b5c3_903fbda6f005.mp4"
+            },
+            {
+                "id": 8,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 23.01.2023 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/29128c6c-17f0-4616-ac74-696c241f3aa9/1e1352cb-607a-4d6f-982b-89c63a0e5b20/presentation_74f4f7d1_35f3_4fb0_9b25_c80e671810f2.mp4"
+            },
+            {
+                "id": 9,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 30.01.2023 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/1840a717-b0bb-42ea-802d-5339e2d46897/379d3590-4c7a-4390-85c0-cfe23309d968/presentation_9eb2a8fc_cc7c_41d8_88f3_ff257705aece.mp4"
+            },
+            {
+                "id": 10,
+                "video_name": "Machine learning in cognitive computational neuroscience (Mo., 06.02.2023 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+                "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/984fa3f6-3493-40b8-83cf-722b03275807/f51cd8e2-fa8c-41b5-b266-7020ce2ad6ca/presentation_a610b459_85ab_4188_9597_65fac589e353.mp4"
+            }
+        ]
+    }
+
+]

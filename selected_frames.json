@@ -1,0 +1,95 @@
+[
+    {
+        "id": 14,
+        "video_name": "3.3.1. Knowledge Representation - Introduction to Artificial Intelligence and Logic Programming (Lecture   Practice) (CS-BP-AI) - SS 2020 | Opencast",
+        "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/297fba5f-9699-417f-b449-2ffe16574b0f/b4093717-f59e-4928-97e7-111bbb06d9a0/331_knowledge_representation.mp4",
+        "frames": [
+            {
+                "frame_index": 13376,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Introduction%20to%20Artificial%20Intelligence%202021/14/frames/13376.png",
+                "height": 1080,
+                "width": 1916
+            },
+            {
+                "frame_index": 16126,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Introduction%20to%20Artificial%20Intelligence%202021/14/frames/16126.png",
+                "height": 1080,
+                "width": 1916
+            },
+            {
+                "frame_index": 13126,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Introduction%20to%20Artificial%20Intelligence%202021/14/frames/13126.png",
+                "height": 1080,
+                "width": 1916
+            },
+            {
+                "frame_index": 22501,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Introduction%20to%20Artificial%20Intelligence%202021/14/frames/22501.png",
+                "height": 1080,
+                "width": 1916
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "video_name": "06-02 Ontological Engineering - Mock course MoAI - SoSe 2021 | Opencast",
+        "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/cec9e0cf-a695-4068-a099-07a9af0c2475/b48f30be-0836-4185-9d8e-0de9fb9bcac8/2021_11_22_23_34___06_02_Ontological_Engineering___Marco_Volpe__presen.mp4",
+        "frames": [
+            {
+                "frame_index": 14626,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Methods%20of%20Artificial%20Intelligence%202021_2022/12/frames/14626.png",
+                "height": 720,
+                "width": 1280
+            },
+            {
+                "frame_index": 0,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Methods%20of%20Artificial%20Intelligence%202021_2022/12/frames/0.png",
+                "height": 720,
+                "width": 1280
+            },
+            {
+                "frame_index": 17751,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Methods%20of%20Artificial%20Intelligence%202021_2022/12/frames/17751.png",
+                "height": 720,
+                "width": 1280
+            },
+            {
+                "frame_index": 10751,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20Methods%20of%20Artificial%20Intelligence%202021_2022/12/frames/10751.png",
+                "height": 720,
+                "width": 1280
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "video_name": "Machine learning in cognitive computational neuroscience (Mo., 09.01.2023 12:00 - 14:00, Ort: 66/E33) - Machine learning in cognitive computational neuroscience - WiSe 2022/23 | Opencast",
+        "path": "https://video4.virtuos.uni-osnabrueck.de/static/mh_default_org/engage-player/60360176-7e90-48c3-928f-07bdbe3aefd0/f7470770-2fe7-4caf-9b50-121861499c9a/presentation_99aed041_dfa6_445c_b37a_959de1747848.mp4",
+        "frames": [
+            {
+                "frame_index": 9626,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20ML%20for%20Cognitive%20Computational%20Neuroscience%202021_2022/6/frames/9626.png",
+                "height": 1080,
+                "width": 1920
+            },
+            {
+                "frame_index": 1,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20ML%20for%20Cognitive%20Computational%20Neuroscience%202021_2022/6/frames/1.png",
+                "height": 1080,
+                "width": 1920
+            },
+            {
+                "frame_index": 27501,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20ML%20for%20Cognitive%20Computational%20Neuroscience%202021_2022/6/frames/27501.png",
+                "height": 1080,
+                "width": 1920
+            },
+            {
+                "frame_index": 10376,
+                "path": "https://dufvzacpnirzfyrdsbgy.supabase.co/storage/v1/object/public/lecture-video-frames/TEST%20ML%20for%20Cognitive%20Computational%20Neuroscience%202021_2022/6/frames/10376.png",
+                "height": 1080,
+                "width": 1920
+            }
+        ]
+    }
+]
